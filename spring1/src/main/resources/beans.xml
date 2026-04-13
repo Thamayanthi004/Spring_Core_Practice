@@ -1,0 +1,16 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Employee Bean -->
+    <bean id="emp1" class="org.apache.maven.archetypes.spring1.Employee">
+        <property name="id" value="101"/>
+        <property name="name" value="Thamayanthi"/>
+    </bean>
+  <!-- Department Bean -->
+    <bean id="dept1" class="org.apache.maven.archetypes.spring1.Department">
+        <property name="empobj" ref="emp1"/>
+    </bean>
+</beans>

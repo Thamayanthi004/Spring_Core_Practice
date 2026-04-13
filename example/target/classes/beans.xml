@@ -1,0 +1,21 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Doctor Bean -->
+    <bean id="doc1" class="org.apache.maven.archetypes.example.Doctor">
+        <property name="id" value="201"/>
+        <property name="name" value="Dr. Ajay"/>
+        <property name="specialization" value="Cardiologist"/>
+    </bean>
+
+    <!-- Hospital Bean -->
+    <bean id="hospital1" class="org.apache.maven.archetypes.example.Hospital">
+        <property name="hospitalId" value="501"/>
+        <property name="hospitalName" value="Apollo Hospital"/>
+        <property name="doctor" ref="doc1"/>
+    </bean>
+
+</beans>

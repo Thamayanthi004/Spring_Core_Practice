@@ -1,0 +1,16 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Payment Beans -->
+    <bean id="credit" class="org.apache.maven.archetypes.customer.CreditCard"/>
+    <bean id="upi" class="org.apache.maven.archetypes.customer.UPI"/>
+
+    <!-- Order Bean -->
+    <bean id="order" class="org.apache.maven.archetypes.customer.Order">
+        <property name="payment" ref="credit"/>
+    </bean>
+
+</beans>
